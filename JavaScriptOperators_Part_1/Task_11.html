@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 11</title>
+</head>
+<body>
+    <script>
+/*
+    Task 11: Login Authentication System
+    -> Accept Username, Password from the user.
+    -> Conditions,
+        - If the Username is "admin" and Password is 12345.
+        - Display, "Login Successful" message Otherwise "Invalid Username or Password".
+        - If username is correct but password is wrong display "Password Incorrect".
+*/
+        var userName = prompt("Enter Your User Name : ");
+        var password = prompt("Enter Your Password : ");
+
+        if(userName!=="admin" && password!=="12345")  alert("Invalid Username or Password");
+        else{
+            if(userName==="admin" && password!=="12345") alert("Password Incorrect");
+            else 
+            {
+                document.write(`<span style="color:green;">Login Successfull!!</span>`);
+            }
+        }
+        
+    </script>
+</body>
+</html>

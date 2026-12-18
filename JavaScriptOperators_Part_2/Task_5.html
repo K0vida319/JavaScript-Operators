@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMARTPAY TRANSACTION STATUS</title>
+</head>
+<body>
+    <script>
+        var walletBalance = Number(prompt("Enter your Wallet Balance : "));
+        var purchaseAmount = Number(prompt("Enter your Purchase Amount : "));
+        var isPremiumMember = Boolean(prompt("Enter your Wallet isPremiumMember : "));
+
+        document.write(`${walletBalance<purchaseAmount ? "Paymemt Declined" : `Payment Approved <br> 
+            Cash Back Amount : ${isPremiumMember ? 100 : 25} <br> Final Balance : ${walletBalance-purchaseAmount} `} <br> `);
+
+</script>
+</body>
+</html>

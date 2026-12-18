@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DIGITAL WALLET PAYMENT</title>
+</head>
+<body>
+    <script>
+        var walletBalance = Number(prompt("Enter Your Waller Balance : "));
+        var purchaseAmount = Number(prompt("Enter Your Purchase Amount : "));
+
+        document.write(`${walletBalance<purchaseAmount ? "Insufficient Balance" : "Payment Successfull!!"} <br> ${walletBalance<purchaseAmount ? "" :`Balance - ${walletBalance-purchaseAmount}`} `);
+
+    </script>
+</body>
+</html>

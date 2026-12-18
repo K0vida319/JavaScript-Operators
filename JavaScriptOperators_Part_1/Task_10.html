@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <title>Task 10</title>
+</head>
+<body class="m-4">
+    <script>
+/*
+    Task 10 : Student Grade Evaluator
+        -> Create a program that:
+            - Accept Student Name.
+            - Accept Marks
+            - Marks must be in between 0 to 100.
+            - If marks are greater than or equal to 35, display "Pass".
+            - Otherwise display "Fail"
+            - If marks are greater than or equal to 90, also display Excellent.
+            - If marks are 100, display Perfect Score.
+*/
+        var studentName = prompt("Enter Your Name : ");
+        var marks = prompt("Enter Your Marks : ");
+
+        if(marks<0 || marks>100) alert("Marks must be in between 0 to 100.");
+        else 
+        {
+            result = document.querySelector("body");
+
+            result.style.fontWeight = "bold";
+
+            result.innerHTML += ` Student Name : ${studentName} <br> Marks : ${marks} <br><br>`;
+        
+            if(marks>=35){
+                result.innerHTML  += `<span style="color:green; font-size:20px;"> PASS </span> <br>`;
+
+                if(marks==100) result.innerHTML += "Perfect Score <br>";
+                else if (marks >= 90) result.innerHTML += "Excellent <br>";
+            }
+            else{
+
+                result.innerHTML  += `<span style="color:red; font-size:20px;"> FAIL </span> <br>`;
+            }
+            
+
+        }
+
+    </script>
+</body>
+</html>

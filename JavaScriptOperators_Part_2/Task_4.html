@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MOVIE TICKET PRICING</title>
+</head>
+<body>
+    <script>
+        var customerAge = Number(prompt("Enter Your Age : "));
+        var ticketPrice = 250;
+
+        document.write(`Customer Age : ${customerAge} <br>`);
+        document.write(`Discount : ${customerAge<18 ? 50 : 0} % <br>`);
+        document.write(`Final Ticket Price : ${customerAge<18 ? 125 : 250}`);
+
+    </script>
+</body>
+</html>
